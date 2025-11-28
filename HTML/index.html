@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ôn Thi Sinh Viên</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="../CSS/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <div class="logo-group">
+          <img
+            src="../images/logo-otsv.webp"
+            alt="Logo Ôn Thi Sinh Viên"
+            class="logo-image"
+          />
+          <div class="logo-text">Ôn Thi Sinh Viên</div>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Trang Chủ</a></li>
+            <li><a href="kiem-tra.html">Kiểm Tra</a></li>
+            <li><a href="ket-qua.html">Kết Quả</a></li>
+            <li><a href="#" id="loginBtn">Đăng Nhập</a></li>
+            <li><a href="#" id="registerBtn">Đăng Ký</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Banner -->
+    <section class="banner">
+      <div class="container">
+        <h1>Đội Ngũ Ôn Thi Số 1</h1>
+        <p>
+          97% Mentor đạt học bổng | GPA mức giỏi và xuất sắc | Thành tích trong
+          NCKH và các cuộc thi lớn
+        </p>
+        <div class="banner-images">
+          <img
+            src="../images/bannerwesbiteonthisinhvien.webp"
+            alt="Đội ngũ Ôn Thi Sinh Viên"
+          />
+        </div>
+      </div>
+    </section>
+    <!-- Homepage Features -->
+    <section class="homepage-features">
+      <div class="container">
+        <a href="mon-hoc.html" class="feature-box">
+          <h3>Danh Mục Môn Học</h3>
+          <p>Hơn 50+ môn đại cương và chuyên ngành để bạn chọn ôn luyện.</p>
+        </a>
+
+        <a href="lich-thi-thu.html" class="feature-box">
+          <h3>Lịch Thi Thử</h3>
+          <p>Cập nhật lịch thi thử theo tuần và thi trực tuyến.</p>
+        </a>
+
+        <a href="thong-ke.html" class="feature-box">
+          <h3>Thống Kê Điểm Trung Bình</h3>
+          <p>Theo dõi tiến trình học tập và điểm trung bình chi tiết.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="container">
+        <div class="stat-item">11+ Năm</div>
+        <div class="stat-item">18+ Trường</div>
+        <div class="stat-item">450+ Khóa Học</div>
+        <div class="stat-item">300k+ Học Viên</div>
+        <div class="stat-item">30k+ Đánh Giá</div>
+        <div class="stat-item">99% Hài Lòng</div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container footer-container">
+        <div class="footer-left">
+          <img
+            src="../images/logo-otsv.webp"
+            alt="Logo Ôn Thi Sinh Viên"
+            class="footer-logo"
+          />
+          <div class="footer-text">
+            <p>Ôn Thi Sinh Viên</p>
+            <p>Địa chỉ: Số 1, Phố Xốm, Quận Hà Đông, TP.Hà Nội</p>
+            <p>
+              Email:
+              <a href="manhcuongphan7@gmail.com">1971020076@dnu.edu.vn</a>
+            </p>
+            <p>Điện thoại: <a href="tel:0565171208">0565171208</a></p>
+          </div>
+        </div>
+        <div class="footer-right">
+          <h4>Liên kết nhanh</h4>
+          <ul>
+            <li><a href="../HTML/home.html">Trang Chủ</a></li>
+            <li><a href="#">Khóa Học</a></li>
+            <li><a href="#">Hoạt Động</a></li>
+            <li><a href="#">Đăng Nhập</a></li>
+            <li><a href="#">Đăng Ký</a></li>
+          </ul>
+          <h4>Mạng xã hội</h4>
+          <div class="social-icons">
+            <a
+              href="https://www.facebook.com/cuongdeptraiuoc1landie?locale=vi_VN"
+              >Facebook</a
+            >
+            <a href="https://www.tiktok.com/@username270920072">TikTok</a>
+            <a href="https://www.youtube.com/@FullhouseDev">Youtube</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2023 Ôn Thi Sinh Viên. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Modal Đăng Nhập -->
+    <div id="loginModal" class="modal">
+      <div class="modal-content">
+        <span class="close" id="closeLogin">&times;</span>
+        <h2>Đăng Nhập</h2>
+        <form>
+          <label>Email</label>
+          <input type="email" placeholder="Nhập email" required />
+          <label>Mật khẩu</label>
+          <input type="password" placeholder="Nhập mật khẩu" required />
+          <button type="submit">Đăng Nhập</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Modal Đăng Ký -->
+    <div id="registerModal" class="modal">
+      <div class="modal-content">
+        <span class="close" id="closeRegister">&times;</span>
+        <h2>Đăng Ký</h2>
+        <form>
+          <label>Họ và tên</label>
+          <input type="text" placeholder="Nhập họ tên" required />
+          <label>Email</label>
+          <input type="email" placeholder="Nhập email" required />
+          <label>Mật khẩu</label>
+          <input type="password" placeholder="Nhập mật khẩu" required />
+          <label>Xác nhận mật khẩu</label>
+          <input type="password" placeholder="Nhập lại mật khẩu" required />
+          <button type="submit">Đăng Ký</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- JS -->
+    <script src="../JAVA/script.js"></script>
+  </body>
+</html>

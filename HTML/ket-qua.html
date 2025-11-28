@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kết Quả Bài Kiểm Tra</title>
+    <link rel="stylesheet" href="../CSS/ket-qua.css" />
+    <link rel="stylesheet" href="../CSS/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="logo-group">
+          <img
+            src="../images/logo-otsv.webp"
+            alt="Logo Ôn Thi Sinh Viên"
+            class="logo-image"
+          />
+          <div class="logo-text">Ôn Thi Sinh Viên</div>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Trang Chủ</a></li>
+            <li><a href="kiem-tra.html">Kiểm Tra</a></li>
+            <li><a href="ket-qua.html">Kết Quả</a></li>
+            <li><a href="#" id="loginBtn">Đăng Nhập</a></li>
+            <li><a href="#" id="registerBtn">Đăng Ký</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="page-section">
+      <div class="container">
+        <h1>Kết Quả Bài Kiểm Tra</h1>
+
+        <!-- Tổng điểm -->
+        <div class="score-summary">
+          <h2>Điểm tổng: <span id="total-score">85%</span></h2>
+          <p>Xếp hạng: <span id="ranking">Top 20%</span></p>
+        </div>
+
+        <!-- Phân tích điểm yếu -->
+        <div class="weakness-section">
+          <h3>Điểm yếu của bạn</h3>
+          <ul>
+            <li>Toán Cao Cấp: 50% đúng</li>
+            <li>Giải Tích 1: 60% đúng</li>
+            <li>Lập Trình C: 40% đúng</li>
+            <li>Triết Học: 70% đúng</li>
+          </ul>
+        </div>
+
+        <!-- Kế hoạch ôn tập -->
+        <div class="plan-section">
+          <h3>Kế hoạch ôn tập gợi ý</h3>
+          <ol>
+            <li>Luyện tập bài Toán Cao Cấp, đề số 3-5</li>
+            <li>Xem lại lý thuyết Giải Tích 1</li>
+            <li>Luyện tập lập trình C với các hàm và cấu trúc vòng lặp</li>
+            <li>Đọc lại nội dung Triết Học, ghi chú các khái niệm chính</li>
+          </ol>
+        </div>
+
+        <!-- So sánh với người khác -->
+        <div class="compare-section">
+          <h3>So sánh với người khác</h3>
+          <p>Bạn làm tốt hơn 75% số người tham gia cùng bài kiểm tra này.</p>
+        </div>
+
+        <button class="btn-back" onclick="window.location.href='index.html'">
+          Quay về Trang Chủ
+        </button>
+      </div>
+    </section>
+  </body>
+  <script src="../JAVA/ket-qua.js"></script>
+</html>
